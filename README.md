@@ -14,9 +14,11 @@ publishes what is on `main` a minute or two after each change.
 
 1. Ask an owner of the organization to add you as a member.
 2. Create a public repository here, for example `my-topic`, with an `index.html`.
-3. In it: *Settings → Pages → Source: Deploy from a branch → `main`, `/ (root)` → Save*. The page is
-   then at `https://nd-cse.github.io/my-topic/`.
-4. To list it on the main page, add an item to `index.html` here, or ask an owner to.
+3. Copy [`LICENSE.md`](LICENSE.md) from here into it, unchanged, and the [License](#license) section
+   below into its README. Every repository of this organization is under Notre Dame's dual license.
+4. In your repository: *Settings → Pages → Source: Deploy from a branch → `main`, `/ (root)` → Save*.
+   The page is then at `https://nd-cse.github.io/my-topic/`.
+5. To list it on the main page, add an item to `index.html` here, or ask an owner to.
 
 Two rules:
 
