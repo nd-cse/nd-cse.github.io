@@ -32,3 +32,13 @@ Two rules:
   tool's address. Its organization, `nd-cse-degree`, holds nothing else, so that no other page can read
   them. If the tool's address ever changes, change it in `degree-check/index.html` and
   `courses/index.html` (twice in each) and in the table above.
+
+## License
+
+Copyright © 2026 University of Notre Dame du Lac.
+
+The files in this repository are under the same dual license as the degree requirement simulation
+tool, whose name the text of [`LICENSE.md`](LICENSE.md) carries: free of charge for non-commercial
+use (academic and research use); for commercial use, a non-exclusive commercial license is required,
+which carries a non-refundable annual fee. For commercial use queries, please contact Notre Dame's
+IDEA Center at softwarelicensing@nd.edu.
