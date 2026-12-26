@@ -7,7 +7,7 @@ publishes what is on `main` a minute or two after each change.
 | Address | What it is | File |
 |---|---|---|
 | https://nd-cse.github.io/ | The main page | `index.html` |
-| https://nd-cse.github.io/degree-check | Opens Graduate Degree Simulation, the degree requirement simulation tool, https://nd-cse-degree.github.io/ | `degree-check/index.html` |
+| https://nd-cse.github.io/degree-check | Opens CSE Graduate Degree Simulation, https://nd-cse-degree.github.io/ | `degree-check/index.html` |
 | https://nd-cse.github.io/courses | Opens the course rules, https://nd-cse-degree.github.io/courses.html | `courses/index.html` |
 
 ## Adding your own page
@@ -37,8 +37,8 @@ Two rules:
 
 Copyright © 2026 University of Notre Dame du Lac.
 
-The files in this repository are under the same dual license as the degree requirement simulation
-tool, whose name the text of [`LICENSE.md`](LICENSE.md) carries: free of charge for non-commercial
-use (academic and research use); for commercial use, a non-exclusive commercial license is required,
+The files in this repository are under the same dual license as CSE Graduate Degree Simulation,
+whose name the text of [`LICENSE.md`](LICENSE.md) carries: free of charge for non-commercial use
+(academic and research use); for commercial use, a non-exclusive commercial license is required,
 which carries a non-refundable annual fee. For commercial use queries, please contact Notre Dame's
 IDEA Center at softwarelicensing@nd.edu.
