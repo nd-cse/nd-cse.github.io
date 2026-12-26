@@ -7,7 +7,7 @@ publishes what is on `main` a minute or two after each change.
 | Address | What it is | File |
 |---|---|---|
 | https://nd-cse.github.io/ | The main page | `index.html` |
-| https://nd-cse.github.io/degree-check | Opens the degree requirement simulation tool, https://nd-cse-degree.github.io/ | `degree-check/index.html` |
+| https://nd-cse.github.io/degree-check | Opens Graduate Degree Simulation, the degree requirement simulation tool, https://nd-cse-degree.github.io/ | `degree-check/index.html` |
 | https://nd-cse.github.io/courses | Opens the course rules, https://nd-cse-degree.github.io/courses.html | `courses/index.html` |
 
 ## Adding your own page
